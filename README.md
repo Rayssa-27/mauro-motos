@@ -36,7 +36,7 @@ Desenvolver uma interface simples, organizada e intuitiva, considerando as neces
 
 ## Aplicativo Base44
 
-Link de acesso: publicação temporária pendente.
+Link de acesso: https://mauro-moto-go.base44.app
 
 ## Instituição
 
