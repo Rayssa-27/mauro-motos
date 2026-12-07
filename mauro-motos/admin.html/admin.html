@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Área do Administrador | Mauro Motos</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <section id="loginSection" class="login-box">
+      <h1>Mauro <span>Motos</span></h1>
+      <h2>Área do Administrador</h2>
+      <p>Entre para consultar os agendamentos.</p>
+
+      <form id="loginForm">
+        <label for="usuario">Usuário</label>
+        <input type="text" id="usuario" required>
+
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" required>
+
+        <button type="submit">Entrar</button>
+        <p id="loginMessage" class="message"></p>
+      </form>
+
+      <a href="index.html" class="back-link">Voltar ao site</a>
+    </section>
+
+    <section id="dashboard" class="dashboard hidden">
+      <header class="dashboard-header">
+        <div>
+          <h1>Mauro <span>Motos</span></h1>
+          <p>Painel de gerenciamento</p>
+        </div>
+        <button id="logoutButton" class="logout-button">Sair</button>
+      </header>
+
+      <h2>Agendamentos</h2>
+
+      <div class="summary">
+        <div class="summary-card">
+          <p>Total</p>
+          <strong id="totalCount">0</strong>
+        </div>
+
+        <div class="summary-card">
+          <p>Pendentes</p>
+          <strong id="pendingCount">0</strong>
+        </div>
+
+        <div class="summary-card">
+          <p>Confirmados</p>
+          <strong id="confirmedCount">0</strong>
+        </div>
+      </div>
+
+      <div class="appointments">
+        <h3>Solicitações recebidas</h3>
+        <div id="appointmentsList"></div>
+      </div>
+
+      <a href="index.html" class="back-link">Voltar ao site</a>
+    </section>
+
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
