@@ -19,7 +19,7 @@ Desenvolver uma interface simples, organizada e intuitiva, considerando as neces
 - [Arquitetura do sistema](documentacao/arquitetura.md)
 - [User Flow](documentacao/user-flow.md)
 - [Heurísticas de Nielsen](documentacao/heuristicas.md):
-Aplicação no projeto:
+   Aplicação no projeto:
 Visibilidade do status do sistema: apresentar mensagens para informar o usuário quando uma solicitação for enviada.
 Correspondência entre o sistema e o mundo real: utilizar palavras simples e familiares aos clientes da oficina.
 Controle e liberdade do usuário: permitir que o usuário volte às etapas anteriores da navegação.
