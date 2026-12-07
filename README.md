@@ -19,18 +19,7 @@ Desenvolver uma interface simples, organizada e intuitiva, considerando as neces
 - [Arquitetura do sistema](documentacao/arquitetura.md)
 - [User Flow](documentacao/user-flow.md)
 - [Heurísticas de Nielsen](documentacao/heuristicas.md):
-   ##Aplicação no projeto:
-Visibilidade do status do sistema: apresentar mensagens para informar o usuário quando uma solicitação for enviada.
-Correspondência entre o sistema e o mundo real: utilizar palavras simples e familiares aos clientes da oficina.
-Controle e liberdade do usuário: permitir que o usuário volte às etapas anteriores da navegação.
-Consistência e padrões: manter cores, fontes e elementos visuais padronizados.
-Prevenção de erros: utilizar campos obrigatórios e validações nos formulários.
-Reconhecimento em vez de memorização: apresentar informações e opções de forma visível.
-Flexibilidade e eficiência de uso: facilitar o acesso às principais funcionalidades.
-Estética e design minimalista: manter uma interface organizada e sem informações desnecessárias.
-Reconhecimento, diagnóstico e recuperação de erros: apresentar mensagens claras quando ocorrer algum erro.
-Ajuda e documentação: disponibilizar informações que orientem o usuário durante a navegação.
-
+  
 ## Tecnologias utilizadas
 
 - HTML
