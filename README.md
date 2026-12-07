@@ -18,7 +18,7 @@ Desenvolver uma interface simples, organizada e intuitiva, considerando as neces
 - [IdeaMap](documentacao/ideamap.md)
 - [Arquitetura do sistema](documentacao/arquitetura.md)
 - [User Flow](documentacao/user-flow.md)
-- [Heurísticas de Nielsen](documentacao/heuristicas.md):
+- [Heurísticas de Nielsen](documentacao/heuristicas.md)
   
 ## Tecnologias utilizadas
 
